@@ -9,6 +9,10 @@ Kisisel marka ve teknolojik danismanlik odakli, modern ve hizli bir web sitesi.
 Bu proje; hizmetler, teknolojiler, projeler, referanslar ve iletisim bolumleriyle
 ziyaretcilere guven veren bir vitrin deneyimi sunmak icin gelistirildi.
 
+## Canli Site
+
+- [efebaydar.dev](https://efebaydar.dev)
+
 ## Ozellikler
 
 - Modern tek sayfa (one-page) kurgu

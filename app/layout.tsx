@@ -9,10 +9,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://efebaydar.dev'),
   title: 'Efe Kaan BAYDAR | Teknolojik Danışmanlık',
   description: 'Bilgisayar Mühendisi Efe Kaan BAYDAR ile fikirlerinizi teknoloji ile hayata geçirin. Frontend, Backend ve Mobile geliştirme alanlarında profesyonel danışmanlık hizmetleri.',
   keywords: ['teknolojik danışmanlık', 'yazılım geliştirme', 'frontend', 'backend', 'mobile', 'bilgisayar mühendisi'],
   authors: [{ name: 'Efe Kaan BAYDAR' }],
+  alternates: {
+    canonical: '/',
+  },
   generator: 'v0.app',
   icons: {
     icon: [
